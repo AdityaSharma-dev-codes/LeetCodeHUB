@@ -3,7 +3,8 @@ class Solution:
         
         smallest = smaller = float('inf')
         
-        for i in range(0, len(nums)):
+        for i in range(len(nums)):
+            
             if nums[i] <= smallest:
                 smallest = nums[i]
 
