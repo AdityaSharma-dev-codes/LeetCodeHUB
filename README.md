@@ -57,6 +57,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | ------- |
 | [0049-group-anagrams](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0345-reverse-vowels-of-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0424-longest-repeating-character-replacement) |
@@ -79,6 +80,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0143-reorder-list) |
+| [0151-reverse-words-in-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0345-reverse-vowels-of-a-string) |
