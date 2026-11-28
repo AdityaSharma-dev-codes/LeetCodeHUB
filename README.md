@@ -62,6 +62,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0242-valid-anagram](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0345-reverse-vowels-of-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0424-longest-repeating-character-replacement) |
+| [0443-string-compression](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0443-string-compression) |
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
 | [1894-merge-strings-alternately](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1894-merge-strings-alternately) |
 ## Dynamic Programming
@@ -85,6 +86,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0345-reverse-vowels-of-a-string) |
+| [0443-string-compression](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0443-string-compression) |
 | [1019-squares-of-a-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1019-squares-of-a-sorted-array) |
 | [1894-merge-strings-alternately](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1894-merge-strings-alternately) |
 ## Sorting
