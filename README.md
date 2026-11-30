@@ -7,6 +7,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0036-valid-sudoku](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0036-valid-sudoku) |
@@ -77,6 +78,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -171,6 +173,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0605-can-place-flowers) |
 ## Longest Increasing Subsequence
