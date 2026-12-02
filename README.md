@@ -68,6 +68,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0424-longest-repeating-character-replacement](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0443-string-compression) |
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
+| [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1894-merge-strings-alternately](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1894-merge-strings-alternately) |
 ## Dynamic Programming
 |  |
@@ -161,6 +162,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0643-maximum-average-subarray-i) |
+| [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Linked List
 |  |
 | ------- |
