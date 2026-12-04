@@ -50,6 +50,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
 | [1319-unique-number-of-occurrences](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1319-unique-number-of-occurrences) |
 | [1392-find-the-difference-of-two-arrays](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1392-find-the-difference-of-two-arrays) |
+| [1777-determine-if-two-strings-are-close](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1777-determine-if-two-strings-are-close) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1798-max-number-of-k-sum-pairs) |
 ## Math
 |  |
@@ -77,6 +78,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0443-string-compression](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0443-string-compression) |
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1777-determine-if-two-strings-are-close](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1777-determine-if-two-strings-are-close) |
 | [1894-merge-strings-alternately](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1894-merge-strings-alternately) |
 ## Dynamic Programming
 |  |
@@ -114,6 +116,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0242-valid-anagram](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0347-top-k-frequent-elements) |
 | [1019-squares-of-a-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1019-squares-of-a-sorted-array) |
+| [1777-determine-if-two-strings-are-close](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1777-determine-if-two-strings-are-close) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1798-max-number-of-k-sum-pairs) |
 ## Depth-First Search
 |  |
@@ -158,6 +161,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0347-top-k-frequent-elements) |
+| [1777-determine-if-two-strings-are-close](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1777-determine-if-two-strings-are-close) |
 ## Quickselect
 |  |
 | ------- |
