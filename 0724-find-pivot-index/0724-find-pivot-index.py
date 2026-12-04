@@ -1,14 +1,14 @@
 class Solution:
     def pivotIndex(self, nums: list[int]) -> int:
         tot = sum(nums)
-        ls = 0
-        
+        l = 0
+
         for i in range(len(nums)):
-            rs = tot - ls - nums[i]
+            r = tot - l - nums[i]
             
-            if rs == ls:
+            if r == l:
                 return i
             
-            ls += nums[i]
+            l += nums[i]
         
         return -1
