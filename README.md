@@ -30,6 +30,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [1019-squares-of-a-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1019-squares-of-a-sorted-array) |
 | [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
 | [1395-minimum-time-visiting-all-points](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1395-minimum-time-visiting-all-points) |
+| [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1798-max-number-of-k-sum-pairs) |
 ## Hash Table
 |  |
@@ -77,6 +78,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | ------- |
 | [0070-climbing-stairs](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
 ## Memoization
 |  |
 | ------- |
@@ -167,6 +169,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0643-maximum-average-subarray-i](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0643-maximum-average-subarray-i) |
 | [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
 ## Linked List
 |  |
 | ------- |
