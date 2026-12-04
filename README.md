@@ -26,6 +26,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0605-can-place-flowers](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0643-maximum-average-subarray-i) |
+| [0724-find-pivot-index](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0724-find-pivot-index) |
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
 | [1019-squares-of-a-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1019-squares-of-a-sorted-array) |
 | [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
@@ -161,6 +162,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0238-product-of-array-except-self) |
+| [0724-find-pivot-index](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0724-find-pivot-index) |
 | [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
