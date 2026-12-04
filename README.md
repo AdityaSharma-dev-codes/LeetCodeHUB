@@ -30,6 +30,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
 | [1019-squares-of-a-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1019-squares-of-a-sorted-array) |
 | [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
+| [1319-unique-number-of-occurrences](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1319-unique-number-of-occurrences) |
 | [1392-find-the-difference-of-two-arrays](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1392-find-the-difference-of-two-arrays) |
 | [1395-minimum-time-visiting-all-points](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1395-minimum-time-visiting-all-points) |
 | [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
@@ -47,6 +48,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0424-longest-repeating-character-replacement](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
+| [1319-unique-number-of-occurrences](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1319-unique-number-of-occurrences) |
 | [1392-find-the-difference-of-two-arrays](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1392-find-the-difference-of-two-arrays) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1798-max-number-of-k-sum-pairs) |
 ## Math
