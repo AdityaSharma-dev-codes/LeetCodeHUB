@@ -28,6 +28,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0643-maximum-average-subarray-i](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0643-maximum-average-subarray-i) |
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
 | [1019-squares-of-a-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1019-squares-of-a-sorted-array) |
+| [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
 | [1395-minimum-time-visiting-all-points](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1395-minimum-time-visiting-all-points) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1798-max-number-of-k-sum-pairs) |
 ## Hash Table
@@ -57,6 +58,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0069-sqrtx](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
 ## String
 |  |
 | ------- |
@@ -157,11 +159,13 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0238-product-of-array-except-self) |
+| [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0643-maximum-average-subarray-i) |
+| [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Linked List
 |  |
