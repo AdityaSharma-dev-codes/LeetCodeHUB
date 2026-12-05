@@ -27,6 +27,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0605-can-place-flowers](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0735-asteroid-collision) |
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
 | [1019-squares-of-a-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1019-squares-of-a-sorted-array) |
 | [1046-max-consecutive-ones-iii](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1046-max-consecutive-ones-iii) |
@@ -142,6 +143,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0054-spiral-matrix) |
+| [0735-asteroid-collision](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0735-asteroid-collision) |
 | [2470-removing-stars-from-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2470-removing-stars-from-a-string) |
 ## Geometry
 |  |
@@ -197,6 +199,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0143-reorder-list) |
+| [0735-asteroid-collision](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0735-asteroid-collision) |
 | [2470-removing-stars-from-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2470-removing-stars-from-a-string) |
 ## Greedy
 |  |
