@@ -80,6 +80,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1777-determine-if-two-strings-are-close](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1777-determine-if-two-strings-are-close) |
 | [1894-merge-strings-alternately](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1894-merge-strings-alternately) |
+| [2470-removing-stars-from-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2470-removing-stars-from-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -141,6 +142,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0054-spiral-matrix) |
+| [2470-removing-stars-from-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2470-removing-stars-from-a-string) |
 ## Geometry
 |  |
 | ------- |
@@ -195,6 +197,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0143-reorder-list) |
+| [2470-removing-stars-from-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2470-removing-stars-from-a-string) |
 ## Greedy
 |  |
 | ------- |
