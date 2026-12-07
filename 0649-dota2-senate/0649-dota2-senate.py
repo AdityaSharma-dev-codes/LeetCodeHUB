@@ -2,8 +2,8 @@ class Solution:
     def predictPartyVictory(self, senate: str) -> str:
         r = deque()
         d = deque()
-        for i in range(len(senate)):
-            if senate[i] == 'R':
+        for i,s in enumerate(senate):
+            if s == 'R':
                 r.append(i)
             else:
                 d.append(i)
