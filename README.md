@@ -77,6 +77,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0345-reverse-vowels-of-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0345-reverse-vowels-of-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0443-string-compression) |
+| [0649-dota2-senate](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0649-dota2-senate) |
 | [0965-unique-email-addresses](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0965-unique-email-addresses) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1777-determine-if-two-strings-are-close](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1777-determine-if-two-strings-are-close) |
@@ -207,6 +208,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0011-container-with-most-water](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0605-can-place-flowers) |
+| [0649-dota2-senate](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0649-dota2-senate) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -218,6 +220,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0649-dota2-senate) |
 | [0969-number-of-recent-calls](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0969-number-of-recent-calls) |
 ## Data Stream
 |  |
