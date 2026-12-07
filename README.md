@@ -211,4 +211,16 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0334-increasing-triplet-subsequence) |
+## Design
+|  |
+| ------- |
+| [0969-number-of-recent-calls](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0969-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0969-number-of-recent-calls](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0969-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0969-number-of-recent-calls](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0969-number-of-recent-calls) |
 <!---LeetCode Topics End-->
