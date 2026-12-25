@@ -110,6 +110,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [1019-squares-of-a-sorted-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1019-squares-of-a-sorted-array) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1798-max-number-of-k-sum-pairs) |
 | [1894-merge-strings-alternately](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1894-merge-strings-alternately) |
+| [2216-delete-the-middle-node-of-a-linked-list](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2216-delete-the-middle-node-of-a-linked-list) |
 ## Sorting
 |  |
 | ------- |
@@ -191,6 +192,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0143-reorder-list](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0206-reverse-linked-list) |
+| [2216-delete-the-middle-node-of-a-linked-list](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2216-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
