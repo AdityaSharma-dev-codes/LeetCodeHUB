@@ -5,23 +5,21 @@
 #         self.next = next
 class Solution:
     def oddEvenList(self, head: ListNode | None) -> ListNode | None:
-        if not head:
+        if not head or not head.next:
             return head
         
-        if not head.next:
-            return head
-            
+
         odd = head
         even = head.next
-        temp = head.next
+        ehead = even
 
         while odd and even and even.next:
             odd.next = even.next
-            even.next = even.next.next
-
             odd = odd.next
+
+            even.next = odd.next
             even = even.next
         
-        odd.next = temp
+        odd.next = ehead
 
         return head
