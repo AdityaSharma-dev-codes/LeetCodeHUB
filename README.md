@@ -36,6 +36,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | [1395-minimum-time-visiting-all-points](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1395-minimum-time-visiting-all-points) |
 | [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/1798-max-number-of-k-sum-pairs) |
+| [2058-concatenation-of-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2058-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -147,6 +148,7 @@ A collection of LeetCode Submissions! - Created using [LeetHub 2.0](https://gith
 | ------- |
 | [0054-spiral-matrix](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/0735-asteroid-collision) |
+| [2058-concatenation-of-array](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2058-concatenation-of-array) |
 | [2470-removing-stars-from-a-string](https://github.com/AdityaSharma-dev-codes/LeetCodeHUB/tree/master/2470-removing-stars-from-a-string) |
 ## Geometry
 |  |
